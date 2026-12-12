@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愛達荷淘金：規則、土地與礦區地圖</title>
+<meta name="description" content="愛達荷：金紀錄點、土地管理者與礦區地圖，以及州的規則。App 中有免費的範例地圖。">
+<link rel="canonical" href="https://kinpatusan.github.io/otakara-map-world/zh-Hant/places/us-id.html">
+<link rel="alternate" hreflang="x-default" href="https://kinpatusan.github.io/otakara-map-world/en/places/us-id.html">
+<link rel="alternate" hreflang="ja" href="https://kinpatusan.github.io/otakara-map-world/ja/places/us-id.html">
+<link rel="alternate" hreflang="en" href="https://kinpatusan.github.io/otakara-map-world/en/places/us-id.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://kinpatusan.github.io/otakara-map-world/zh-Hans/places/us-id.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://kinpatusan.github.io/otakara-map-world/zh-Hant/places/us-id.html">
+<link rel="alternate" hreflang="ko" href="https://kinpatusan.github.io/otakara-map-world/ko/places/us-id.html">
+<link rel="alternate" hreflang="es" href="https://kinpatusan.github.io/otakara-map-world/es/places/us-id.html">
+<link rel="alternate" hreflang="fr" href="https://kinpatusan.github.io/otakara-map-world/fr/places/us-id.html">
+<link rel="alternate" hreflang="de" href="https://kinpatusan.github.io/otakara-map-world/de/places/us-id.html">
+<link rel="alternate" hreflang="it" href="https://kinpatusan.github.io/otakara-map-world/it/places/us-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://kinpatusan.github.io/otakara-map-world/pt-BR/places/us-id.html">
+<style>
+:root{
+  --gold:#c8a34a; --gold-soft:#e6d3a3;
+  --ink:#1b1b1f; --sub:#6b6b73; --line:#e6e6ea;
+  --bg:#fbfaf7; --card:#fff; --accent:#7c6bd6;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#ececf1; --sub:#a0a0a8; --line:#33333a;
+         --bg:#141416; --card:#1d1d21; --gold:#d9b968; --gold-soft:#e6d3a3; }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",
+    "Segoe UI",system-ui,sans-serif;
+  line-height:1.85; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px 72px}
+header.site{
+  background:linear-gradient(160deg,#2b2620 0%,#3d3527 55%,#241f1a 100%);
+  color:#fff; padding:34px 0 30px; margin-bottom:34px;
+}
+header.site .wrap{padding-bottom:0}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .mark{
+  width:52px;height:52px;border-radius:13px;flex:none;display:block;
+  box-shadow:0 3px 12px rgba(0,0,0,.4);
+}
+.brand h1{font-size:1.28rem;margin:0;letter-spacing:.01em}
+.brand p{margin:2px 0 0;color:var(--gold-soft);font-size:.85rem}
+nav.site{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
+nav.site a{
+  color:#fff;text-decoration:none;font-size:.86rem;
+  padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+}
+nav.site a.on{background:var(--gold);border-color:var(--gold);color:#241f1a;font-weight:700}
+h2{
+  font-size:1.06rem;margin:2.4rem 0 .8rem;padding-left:.65rem;
+  border-left:4px solid var(--gold);line-height:1.5;
+}
+p{margin:.7rem 0}
+.lead{color:var(--sub);font-size:.97rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:4px 20px;margin:1rem 0;
+}
+ul{padding-left:1.2rem;margin:.6rem 0}
+li{margin:.35rem 0}
+a{color:#8a6fd8}
+.faq dt{font-weight:700;margin-top:1.3rem}
+.faq dd{margin:.3rem 0 0;color:var(--sub)}
+.mail{
+  display:inline-block;margin:.3rem 0 .6rem;padding:11px 18px;border-radius:10px;
+  background:var(--gold);color:#241f1a;font-weight:700;text-decoration:none;
+}
+.langs{margin-top:2.6rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.langs .label{color:var(--sub);font-size:.8rem;margin-bottom:.5rem}
+.langs a{
+  display:inline-block;margin:0 .45rem .5rem 0;padding:5px 12px;
+  border:1px solid var(--line);border-radius:999px;font-size:.84rem;
+  text-decoration:none;color:var(--ink);background:var(--card);
+}
+.langs a.on{border-color:var(--gold);color:var(--gold);font-weight:700}
+footer.site{color:var(--sub);font-size:.8rem;margin-top:2.4rem;
+  padding-top:1.2rem;border-top:1px solid var(--line)}
+.hub{max-width:520px;margin:12vh auto;text-align:center;padding:0 20px}
+.hub .langs{border:0}
+
+h3{font-size:.98rem;margin:1.6rem 0 .4rem}
+.tag{display:inline-block;margin-left:.4rem;padding:0 .5rem;border-radius:999px;border:1px solid var(--gold);
+  color:var(--gold);font-size:.75rem}
+.brand .name{font-size:1.28rem;margin:0;font-weight:700;letter-spacing:.01em}
+h1.place{font-size:1.4rem;margin:0 0 .6rem;line-height:1.5}
+li p.note{margin:.35rem 0 .2rem;font-size:.88rem;color:var(--sub);line-height:1.65}
+li p.facts{margin:.3rem 0 .1rem;font-size:.88rem;line-height:1.6}
+li p.facts.view,li span.kind.view{font-weight:700}
+li p.seeded,li p.law{margin:.2rem 0;font-size:.88rem;color:var(--sub);line-height:1.65}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <img class="mark" src="../../icon.png" alt="" width="52" height="52">
+      <div>
+        <div class="name">世界尋寶地圖</div>
+        <p>海外砂金與礦物的採集候選地</p>
+      </div>
+    </div>
+    <nav class="site"><a href="../howto.html">使用方法</a><a href="../support.html">支援</a><a href="../privacy.html">隱私權</a><a href="./index.html" class="on">國家列表</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1 class="place">愛達荷淘金：規則、土地與礦區地圖</h1>
+  <h2>州的規定</h2>
+  <div class="card"><p>此地圖上的點是有砂金記錄的地方（USGS 礦床資料庫）。有實際產出記錄的點，現在也仍可能出金。現在的情況請在現場確認。</p><p>在美國，採集規定因土地管理者而異。本州的點為「需確認」或「禁止區域」（國家公園管理局和魚類及野生動物管理局土地上的點為「禁止區域」；州立公園和州託管地上的點為「需確認」）。出發前請確認該土地管理者的規定。</p><p>礦區（他人擁有採礦權的地方）是截至資料日期的 BLM 記錄，只精確到四分之一地段。BLM 的頁面寫道：在礦區內，未經權利人許可不能採集。沒有私有礦產權的地圖。出發前請確認土地管理者的規定和最新礦區（BLM 的 MLRS 地圖）。</p><p>在原住民區域（保留地、託管地），進入和採集取決於部落的規定。州水資源局的指南寫道，在河流常水位線以下使用動力工具需要許可（詳見各點的規定）。</p><ul><li><a href="https://mlrs.blm.gov/" rel="noopener">BLM MLRS (mining claims map)</a></li><li><a href="https://www.blm.gov/programs/recreation/rockhounding" rel="noopener">Bureau of Land Management: Rockhounding</a></li><li><a href="https://www.blm.gov/Learn/Can-I-Keep-This" rel="noopener">Bureau of Land Management: Can I keep this?</a></li></ul></div>
+  <p><a href="./us.html">該國的規定 — 美國</a></p>
+  <h2>套裝列表</h2>
+  <h3>砂金</h3>
+  <div class="card"><ul><li>愛達荷：砂金記錄與土地地圖</li><li>愛達荷：Clearwater 縣（示例） <span class="tag">範例</span></li></ul><p class="lead">關於本地圖</p><p>在地圖上顯示愛達荷的砂金記錄點（USGS 礦床資料庫中名稱含 placer 的金記錄），以及土地管理者（BLM、國有林、國家公園管理局、州立公園等）的區域、荒野保護區等指定區域、原住民區域和礦區地塊。</p><p>每個點顯示土地管理者、是否在礦區內、是否在指定區域內以及等級與規定。顯示地圖期間，會提示目前位置的土地管理者和礦區（僅在裝置內計算）。</p></div>
+  <h2>在 App 中檢視</h2>
+  <p><a href="https://apps.apple.com/app/id6832050426" class="mail" rel="noopener">在 App Store 中檢視</a></p>
+  <div class="langs">
+    <div class="label">語言</div>
+    <a href="../../ja/places/us-id.html" class="">日本語</a><a href="../../en/places/us-id.html" class="">English</a><a href="../../zh-Hans/places/us-id.html" class="">简体中文</a><a href="../../zh-Hant/places/us-id.html" class="on">繁體中文</a><a href="../../ko/places/us-id.html" class="">한국어</a><a href="../../es/places/us-id.html" class="">Español</a><a href="../../fr/places/us-id.html" class="">Français</a><a href="../../de/places/us-id.html" class="">Deutsch</a><a href="../../it/places/us-id.html" class="">Italiano</a><a href="../../pt-BR/places/us-id.html" class="">Português</a>
+  </div>
+  <footer class="site">
+    本 App 是採集候選地的地圖，並不保證一定能找到。<br>最後更新：2026年12月9日 · <a href="../howto.html">使用方法</a> · <a href="../support.html">支援</a> · <a href="../privacy.html">隱私權</a>
+  </footer>
+</main>
+</body>
+</html>
