@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>維多利亞淘金：規則、土地類別與許可證區域地圖</title>
+<meta name="description" content="維多利亞：金紀錄點、土地類別與許可證區域地圖，以及州的規則。另有名勝。App 中有免費的範例地圖。">
+<link rel="canonical" href="https://kinpatusan.github.io/otakara-map-world/zh-Hant/places/au-vic.html">
+<link rel="alternate" hreflang="x-default" href="https://kinpatusan.github.io/otakara-map-world/en/places/au-vic.html">
+<link rel="alternate" hreflang="ja" href="https://kinpatusan.github.io/otakara-map-world/ja/places/au-vic.html">
+<link rel="alternate" hreflang="en" href="https://kinpatusan.github.io/otakara-map-world/en/places/au-vic.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://kinpatusan.github.io/otakara-map-world/zh-Hans/places/au-vic.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://kinpatusan.github.io/otakara-map-world/zh-Hant/places/au-vic.html">
+<link rel="alternate" hreflang="ko" href="https://kinpatusan.github.io/otakara-map-world/ko/places/au-vic.html">
+<link rel="alternate" hreflang="es" href="https://kinpatusan.github.io/otakara-map-world/es/places/au-vic.html">
+<link rel="alternate" hreflang="fr" href="https://kinpatusan.github.io/otakara-map-world/fr/places/au-vic.html">
+<link rel="alternate" hreflang="de" href="https://kinpatusan.github.io/otakara-map-world/de/places/au-vic.html">
+<link rel="alternate" hreflang="it" href="https://kinpatusan.github.io/otakara-map-world/it/places/au-vic.html">
+<link rel="alternate" hreflang="pt-BR" href="https://kinpatusan.github.io/otakara-map-world/pt-BR/places/au-vic.html">
+<style>
+:root{
+  --gold:#c8a34a; --gold-soft:#e6d3a3;
+  --ink:#1b1b1f; --sub:#6b6b73; --line:#e6e6ea;
+  --bg:#fbfaf7; --card:#fff; --accent:#7c6bd6;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#ececf1; --sub:#a0a0a8; --line:#33333a;
+         --bg:#141416; --card:#1d1d21; --gold:#d9b968; --gold-soft:#e6d3a3; }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",
+    "Segoe UI",system-ui,sans-serif;
+  line-height:1.85; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px 72px}
+header.site{
+  background:linear-gradient(160deg,#2b2620 0%,#3d3527 55%,#241f1a 100%);
+  color:#fff; padding:34px 0 30px; margin-bottom:34px;
+}
+header.site .wrap{padding-bottom:0}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .mark{
+  width:52px;height:52px;border-radius:13px;flex:none;display:block;
+  box-shadow:0 3px 12px rgba(0,0,0,.4);
+}
+.brand h1{font-size:1.28rem;margin:0;letter-spacing:.01em}
+.brand p{margin:2px 0 0;color:var(--gold-soft);font-size:.85rem}
+nav.site{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
+nav.site a{
+  color:#fff;text-decoration:none;font-size:.86rem;
+  padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+}
+nav.site a.on{background:var(--gold);border-color:var(--gold);color:#241f1a;font-weight:700}
+h2{
+  font-size:1.06rem;margin:2.4rem 0 .8rem;padding-left:.65rem;
+  border-left:4px solid var(--gold);line-height:1.5;
+}
+p{margin:.7rem 0}
+.lead{color:var(--sub);font-size:.97rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:4px 20px;margin:1rem 0;
+}
+ul{padding-left:1.2rem;margin:.6rem 0}
+li{margin:.35rem 0}
+a{color:#8a6fd8}
+.faq dt{font-weight:700;margin-top:1.3rem}
+.faq dd{margin:.3rem 0 0;color:var(--sub)}
+.mail{
+  display:inline-block;margin:.3rem 0 .6rem;padding:11px 18px;border-radius:10px;
+  background:var(--gold);color:#241f1a;font-weight:700;text-decoration:none;
+}
+.langs{margin-top:2.6rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.langs .label{color:var(--sub);font-size:.8rem;margin-bottom:.5rem}
+.langs a{
+  display:inline-block;margin:0 .45rem .5rem 0;padding:5px 12px;
+  border:1px solid var(--line);border-radius:999px;font-size:.84rem;
+  text-decoration:none;color:var(--ink);background:var(--card);
+}
+.langs a.on{border-color:var(--gold);color:var(--gold);font-weight:700}
+footer.site{color:var(--sub);font-size:.8rem;margin-top:2.4rem;
+  padding-top:1.2rem;border-top:1px solid var(--line)}
+.hub{max-width:520px;margin:12vh auto;text-align:center;padding:0 20px}
+.hub .langs{border:0}
+
+h3{font-size:.98rem;margin:1.6rem 0 .4rem}
+.tag{display:inline-block;margin-left:.4rem;padding:0 .5rem;border-radius:999px;border:1px solid var(--gold);
+  color:var(--gold);font-size:.75rem}
+.brand .name{font-size:1.28rem;margin:0;font-weight:700;letter-spacing:.01em}
+h1.place{font-size:1.4rem;margin:0 0 .6rem;line-height:1.5}
+li p.note{margin:.35rem 0 .2rem;font-size:.88rem;color:var(--sub);line-height:1.65}
+li p.facts{margin:.3rem 0 .1rem;font-size:.88rem;line-height:1.6}
+li p.facts.view,li span.kind.view{font-weight:700}
+li p.seeded,li p.law{margin:.2rem 0;font-size:.88rem;color:var(--sub);line-height:1.65}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <img class="mark" src="../../icon.png" alt="" width="52" height="52">
+      <div>
+        <div class="name">世界尋寶地圖</div>
+        <p>海外砂金與礦物的採集候選地</p>
+      </div>
+    </div>
+    <nav class="site"><a href="../howto.html">使用方法</a><a href="../support.html">支援</a><a href="../privacy.html">隱私權</a><a href="./index.html" class="on">國家列表</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1 class="place">維多利亞淘金：規則、土地類別與許可證區域地圖</h1>
+  <h2>州的規定</h2>
+  <div class="card"><p>此地圖上的點是有金開採或產出記錄的地方（州的礦山與礦物產地登記冊 MINSITE）。現在的情況請在現場確認。</p><p>主管機關的頁面寫道，在 Victoria 進行 prospecting 需要 Miner's Right。包括可能可以前往的點在內，前往之前請向 Resources Victoria 或土地管理者確認。</p><ul><li><a href="https://www.parks.vic.gov.au/things-to-do/fossicking-prospecting" rel="noopener">Parks Victoria: Fossicking and prospecting</a></li><li><a href="https://resources.vic.gov.au/recreational-prospecting" rel="noopener">Resources Victoria, Recreational prospecting</a></li><li><a href="https://resources.vic.gov.au/licensing-approvals/licensing-glossary" rel="noopener">Resources Victoria, Licensing glossary</a></li><li><a href="https://resources.vic.gov.au/recreational-prospecting/A-guide-to-recreational-prospecting.pdf" rel="noopener">Resources Victoria, A guide to recreational prospecting</a></li><li><a href="https://resources.vic.gov.au/licensing-approvals/mineral-licences/section-7-exemptions" rel="noopener">Resources Victoria, Section 7 exemptions</a></li><li><a href="https://resources.vic.gov.au/recreational-prospecting/rivers-and-streams-where-you-cant-fossick" rel="noopener">Resources Victoria, Rivers and streams where you can't fossick</a></li></ul></div>
+  <p><a href="./au.html">該國的規定 — 澳洲</a></p>
+  <h2>套裝列表</h2>
+  <h3>砂金</h3>
+  <div class="card"><ul><li>維多利亞：金記錄與土地地圖</li><li>維多利亞：Whitfield - Harrietville State Forest（示例） <span class="tag">範例</span></li></ul><p class="lead">關於本地圖</p><p>在地圖上顯示 Victoria 的金記錄點（來自州的礦山與礦物產地登記冊 MINSITE：舊金礦（礦脈）記錄 2,297 筆、砂金開採記錄 370 筆、其他金記錄 180 筆），以及州有林等土地類別、禁止區域和許可證區域。</p><p>可能可以前往的點（州有林上的記錄，位於豁免區域及採礦、探查、保留許可證地塊之外）有 2,400 個。bushland reserve、地區公園上的記錄，以及標有重疊區域的記錄，作為需確認的點分開顯示。</p><p>可用地圖上方的標籤切換記錄類型。地圖開啟期間，會提示目前位置的土地類別和許可證區域（僅在裝置上計算）。</p></div>
+  <h2>名勝與體驗設施</h2>
+  <div class="card places"><ul><li><strong>Castlemaine Diggings National Heritage Park (prospecting areas)</strong> — Victoria · <span class="kind">景點</span> · 砂金 · 出處: <a href="https://www.parks.vic.gov.au/things-to-do/fossicking-prospecting" class="src" rel="noopener">www.parks.vic.gov.au</a><p class="facts"><span class="take">帶走: 據記載需要許可</span> · <span class="tier">規定的級別: 已核對的來源中無禁止</span></p><p class="note">Parks Victoria 為每個公園發布 prospecting 指南（地圖）的公園之一。公園的地圖區分了可以 prospecting 和不可以 prospecting 的地方，Parks Victoria 寫道，prospecting 需要 Miner's Right 且必須隨身攜帶，用 Miner's Right 可以尋找金、寶石和礦物。還寫道，2026-10-05 新設了一座公園，可以 prospecting 的地方發生了變化。Miner's Right 的費用、數量和工具規定沒有讀到。坐標：鎮一級的點（Castlemaine），並非設施或產地本身的位置。</p></li><li><strong>Central Deborah Gold Mine</strong> — Victoria · <span class="kind view">僅供參觀的景點</span> · 砂金 · 出處: <a href="https://www.central-deborah.com/visit/tour-times-admission" class="src" rel="noopener">www.central-deborah.com</a><p class="facts view"><span class="take">帶走: 這是僅供參觀的地點（不能帶走）</span> · <span class="tier">規定的級別: 僅供參觀的景點</span></p><p class="note">Bendigo 的金礦遺址，經營者寫明可以在嚮導帶領下參觀地下 61 m 的礦道，並在地表的博物館看到金塊“Hand of Faith”的複製品。這是只能參觀的景點（沒有關於採集的句子）。坐標：市鎮一級的點（Bendigo），並非設施或產地本身的位置。</p></li></ul></div>
+  <h2>未在地圖上標點的地點</h2>
+  <div class="card unplaced"><ul><li><strong>Sovereign Hill (gold panning)</strong> — Victoria · <span class="kind">體驗設施</span> · 砂金 · 出處: <a href="https://www.sovereignhill.com.au/events/gold-panning/" class="src" rel="noopener">www.sovereignhill.com.au</a><p class="facts"><span class="take">帶走: 據記載可付費採集</span> · <span class="tier">規定的級別: 需確認</span></p></li><li><strong>Greater Bendigo National Park and Bendigo Regional Park (prospecting areas)</strong> — Victoria · <span class="kind">景點</span> · 砂金 · 出處: <a href="https://www.parks.vic.gov.au/things-to-do/fossicking-prospecting" class="src" rel="noopener">www.parks.vic.gov.au</a><p class="facts"><span class="take">帶走: 據記載需要許可</span> · <span class="tier">規定的級別: 已核對的來源中無禁止</span></p></li></ul></div>
+  <h2>在 App 中檢視</h2>
+  <p><a href="https://apps.apple.com/app/id6832050426" class="mail" rel="noopener">在 App Store 中檢視</a></p>
+  <div class="langs">
+    <div class="label">語言</div>
+    <a href="../../ja/places/au-vic.html" class="">日本語</a><a href="../../en/places/au-vic.html" class="">English</a><a href="../../zh-Hans/places/au-vic.html" class="">简体中文</a><a href="../../zh-Hant/places/au-vic.html" class="on">繁體中文</a><a href="../../ko/places/au-vic.html" class="">한국어</a><a href="../../es/places/au-vic.html" class="">Español</a><a href="../../fr/places/au-vic.html" class="">Français</a><a href="../../de/places/au-vic.html" class="">Deutsch</a><a href="../../it/places/au-vic.html" class="">Italiano</a><a href="../../pt-BR/places/au-vic.html" class="">Português</a>
+  </div>
+  <footer class="site">
+    本 App 是採集候選地的地圖，並不保證一定能找到。<br>最後更新：2026年12月14日 · <a href="../howto.html">使用方法</a> · <a href="../support.html">支援</a> · <a href="../privacy.html">隱私權</a>
+  </footer>
+</main>
+</body>
+</html>
